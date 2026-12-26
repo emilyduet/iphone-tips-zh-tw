@@ -130,6 +130,22 @@ Short iPhone how-to notes in Traditional Chinese, based on Apple's official iPho
 
 官方說明：[1](https://support.apple.com/zh-tw/guide/iphone/iph01954dc44/27/ios/27)、[2](https://support.apple.com/zh-tw/guide/iphone/iph6e7d349d1/27/ios/27)
 
+## 8 招 iPhone 翻譯：菜單、問路、訊息、講電話，沒網路也能用
+
+- 先下載語言：設定 → App → 翻譯 → 語言 → 按下載（兩邊語言都要）；「裝置端翻譯」選「永遠」，就只在手機裡處理
+- 用說的：翻譯 App → 選語言 → 按麥克風說 → 按播放唸出來，或點箭頭放大給對方看；按星星存常用句
+- 菜單、路牌：翻譯 App → 相機 → 選語言 → 對準文字 → 按快門定住，再放大看
+- 拍過的照片：翻譯 App → 相機 → 照片圖庫 → 選照片 → 分享，可存下翻好的圖
+- 面對面聊天：翻譯 App → 對話 → 輪流按麥克風；「顯示方式」→「面對面顯示」；「⋯」→「自動翻譯」
+- 信件、備忘錄：選取文字 → 翻譯（沒看到就點箭頭）→ 自己打的字可「以翻譯取代」
+- 不能選的字：截圖後點「翻譯」；沒有這顆按鈕，就用上面「拍過的照片」那招
+- 外文訊息：對話最上方的名字 → 往下滑 →「翻譯原文」或「翻譯語言」
+- 講電話：通話中 → 更多 → 即時翻譯 → 選兩邊語言 → 開始翻譯（只限一對一）
+- 訊息和電話的即時翻譯，需要 iPhone 15 Pro、15 Pro Max 或 16 系列以後
+- 翻譯會出錯，看醫生、簽合約請找真的會講的人幫忙
+
+官方說明：[1](https://support.apple.com/zh-tw/guide/iphone/iphddb6e7264/27/ios/27)、[2](https://support.apple.com/zh-tw/guide/iphone/iphd74cb450f/27/ios/27)、[3](https://support.apple.com/zh-tw/guide/iphone/iphea8b95631/27/ios/27)、[4](https://support.apple.com/zh-tw/guide/iphone/n4pjjxr31uel/27/ios/27)、[5](https://support.apple.com/zh-tw/guide/iphone/iphab4dcff1d/27/ios/27)、[6](https://support.apple.com/zh-tw/guide/iphone/iphc872c0115/27/ios/27)、[7](https://support.apple.com/zh-tw/guide/iphone/iphyrz4rgtgk/27/ios/27)、[8](https://support.apple.com/zh-tw/guide/iphone/ly3pl0v38sek/27/ios/27)
+
 ## 授權
 
 文字整理採 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hant)，請標示 EmilyDuet。iPhone、iOS、iMessage、Apple Wallet 是 Apple Inc. 的商標。
