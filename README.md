@@ -56,6 +56,24 @@ Short iPhone how-to notes in Traditional Chinese, based on Apple's official iPho
 
 官方說明：[1](https://support.apple.com/zh-tw/guide/iphone/iphd6804774e/27/ios/27)、[2](https://support.apple.com/zh-tw/guide/iphone/iph3c076905a/27/ios/27)、[3](https://support.apple.com/zh-tw/guide/iphone/iph59095ec58/27/ios/27)、[4](https://support.apple.com/zh-tw/guide/iphone/iph3e2e367e/27/ios/27)、[5](https://support.apple.com/zh-tw/guide/iphone/iph0ede5b8d6/27/ios/27)
 
+## 9 招 iPhone 照片修圖：清路人、背景變寬、去背、影片存成照片
+
+前 3 招要 iPhone 15 Pro、15 Pro Max 或 16 系列以後；部分語言或地區不能用，每天有使用上限。
+
+1. **清除**：打開照片 → 編輯 → 工具 → 清除 → 點一下、掃過或圈起路人 → 完成
+2. **延伸**：編輯 → 工具 → 延伸 → 兩指捏合照片 → 延伸 → 完成
+3. **重構**（換角度）：編輯 → 工具 → 重構 → 拖移照片 → 重構 → 完成
+4. **去背**：按住主體，出現外框 → 拷貝、加入貼圖或分享
+5. **影片存照片**：影片暫停 → ⋯ → 將影片影格儲存為照片
+6. **增強**：編輯 → 調整 → 點魔術棒；往左滑可調曝光、增豔、亮部
+7. **背景模糊**：人像照 → 編輯 → 人像 → 拖「景深」滑桿
+8. **裁切、拉直**：編輯 → 裁切 → 選比例、拖角落或拖滑桿 → 完成
+9. **整批套用**：修好的照片 → ⋯ → 拷貝編輯 → 拷貝；圖庫 → 選取多張 → ⋯ → 貼上編輯
+
+想變回原圖：打開照片 → ⋯ → 回復原狀
+
+官方說明：[1](https://support.apple.com/zh-tw/guide/iphone/xy0grrlxue5w/27/ios/27)、[2](https://support.apple.com/zh-tw/guide/iphone/iphfe4809658/27/ios/27)、[3](https://support.apple.com/zh-tw/guide/iphone/prpgpkjxvfn9/27/ios/27)、[4](https://support.apple.com/zh-tw/guide/iphone/iphb08064d57/27/ios/27)、[5](https://support.apple.com/zh-tw/guide/iphone/iph310a9a220/27/ios/27)、[6](https://support.apple.com/zh-tw/guide/iphone/iph0f3ebb1dd/27/ios/27)、[7](https://support.apple.com/zh-tw/guide/iphone/iph2413db0ab/27/ios/27)
+
 ## 授權
 
 文字整理採 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hant)，請標示 EmilyDuet。iPhone、iOS、iMessage、Apple Wallet 是 Apple Inc. 的商標。
