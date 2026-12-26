@@ -74,6 +74,62 @@ Short iPhone how-to notes in Traditional Chinese, based on Apple's official iPho
 
 官方說明：[1](https://support.apple.com/zh-tw/guide/iphone/xy0grrlxue5w/27/ios/27)、[2](https://support.apple.com/zh-tw/guide/iphone/iphfe4809658/27/ios/27)、[3](https://support.apple.com/zh-tw/guide/iphone/prpgpkjxvfn9/27/ios/27)、[4](https://support.apple.com/zh-tw/guide/iphone/iphb08064d57/27/ios/27)、[5](https://support.apple.com/zh-tw/guide/iphone/iph310a9a220/27/ios/27)、[6](https://support.apple.com/zh-tw/guide/iphone/iph0f3ebb1dd/27/ios/27)、[7](https://support.apple.com/zh-tw/guide/iphone/iph2413db0ab/27/ios/27)
 
+## 1 個開關讓 iPhone 鬧鐘變大聲！鈴聲調小也不怕睡過頭，iOS 27 單獨調音量
+
+- 設定 → 音效與觸覺回饋
+- 「鬧鐘和計時器」下方：關閉「與鈴聲音量相同」→ 拖移音量滑桿
+- 找不到：在設定裡搜尋「音量」→ 點「鬧鐘和計時器」
+- 注意：睡眠排程的「起床」鬧鐘不受這個音量影響，要另外調
+- 靜音模式、勿擾模式開著，鬧鐘一樣會響
+- 改完先設一個 1 分鐘後的鬧鐘試聽
+
+官方說明：[1](https://support.apple.com/zh-tw/guide/iphone/iph2909d3a74/27/ios/27)、[2](https://support.apple.com/zh-tw/guide/iphone/iphefb3daa42/27/ios/27)、[3](https://support.apple.com/zh-tw/guide/iphone/iph079e1fe9d/27/ios/27)
+
+## 3 個設定擋掉 iPhone 陌生來電！先問對方是誰再響，垃圾電話自動分開
+
+- 先問再響：設定 → App → 電話 → 選「詢問致電原因」，對方說完姓名和原因，手機才會響
+- 直接靜音：同一處選「靜音」，未儲存的號碼轉到語音信箱，通話記錄看得到
+- 陌生號碼分開：開啟「未知的來電」，會移到另一個列表
+- 垃圾電話：開啟「垃圾來電」，電信業者認出的會靜音並分開
+- 查看：電話 App → 過濾按鈕 → 未知的來電／垃圾來電
+- 等快遞、面試、醫院電話時先關掉，或先把號碼存進聯絡人
+- 來電時的語音會用 iPhone 的預設語言；中文問答效果沒有實測
+
+官方說明：[1](https://support.apple.com/zh-tw/guide/iphone/iphe4b3f7823/27/ios/27)、[2](https://support.apple.com/zh-tw/guide/iphone/iph3c993cbc/27/ios/27)、[3](https://support.apple.com/zh-tw/guide/iphone/iphd1cf4268/27/ios/27)
+
+## 3 種方法找回 iPhone Wi-Fi 密碼！忘了也看得到，朋友掃一下就連上
+
+- 看密碼：密碼 App → Wi-Fi → 選網路 → 點「密碼」欄位（可拷貝）
+- 掃條碼：同一個網路頁面 → 點「顯示網路行動條碼」，朋友掃描就能加入
+- 靠近分享：朋友在 Wi-Fi 設定點你家網路 → 你的 iPhone 跳出詢問 → 點「分享密碼」
+- 沒跳出來：兩人要互存聯絡人、關掉個人熱點、開著藍牙和 Wi-Fi，你的 iPhone 要先解鎖並連上那個網路
+- 密碼只分享給信任的人
+
+官方說明：[1](https://support.apple.com/zh-tw/guide/iphone/iph96e6aa9bb/27/ios/27)、[2](https://support.apple.com/zh-tw/guide/iphone/iphd18e98624/27/ios/27)、[3](https://support.apple.com/zh-tw/guide/iphone/iph9374b7411/27/ios/27)、[4](https://support.apple.com/zh-tw/guide/iphone/iphd1cf4268/27/ios/27)
+
+## 3 步驟把充電中的 iPhone 變床頭時鐘！待機模式怎麼開、晚上太亮怎麼調
+
+- 打開：設定 → 待機模式 → 確定已開啟
+- 擺放：鎖定手機 → 接上充電器 → 橫著放好、保持不動
+- 換樣子：時鐘出現後左右滑
+- 自訂：按住錶面 → ＋ 新增，或點「自訂」（iPhone Duo 要 iOS 27，其他機型要 iOS 27.3 以上）
+- 太亮：設定 → 待機模式 → 夜間模式，光線暗時會變暗、變紅
+- 隱私：設定 → 待機模式 → 顯示通知 →「只在點一下時顯示預覽內容」
+- 有「永遠顯示」的機型才會一直亮，其他機型點一下螢幕就好
+
+官方說明：[1](https://support.apple.com/zh-tw/guide/iphone/iph878d77632/27/ios/27)、[2](https://support.apple.com/zh-tw/guide/iphone/iphd1cf4268/27/ios/27)
+
+## 4 招管好 iPhone 位置分享！時間到自動停，忘了關也不怕一直被看到
+
+- 分享：尋找 → 聯絡人 → ＋ → 分享我的位置 → 選朋友
+- 時間：選「自訂」，可設定持續多久或幾點結束
+- 暫停：聯絡人 → 點那個人 → 更多 → 隱藏位置；完全停掉：停止分享我的位置
+- 一次全關：本人 → 關閉「分享我的位置」
+- 朋友看不到你：設定 → 隱私權與安全性 → 定位服務 → 確認「尋找」有開
+- 定期打開尋找看一下，現在還在分享給誰
+
+官方說明：[1](https://support.apple.com/zh-tw/guide/iphone/iph01954dc44/27/ios/27)、[2](https://support.apple.com/zh-tw/guide/iphone/iph6e7d349d1/27/ios/27)
+
 ## 授權
 
 文字整理採 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hant)，請標示 EmilyDuet。iPhone、iOS、iMessage、Apple Wallet 是 Apple Inc. 的商標。
