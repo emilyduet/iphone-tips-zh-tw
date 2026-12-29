@@ -146,6 +146,49 @@ Short iPhone how-to notes in Traditional Chinese, based on Apple's official iPho
 
 官方說明：[1](https://support.apple.com/zh-tw/guide/iphone/iphddb6e7264/27/ios/27)、[2](https://support.apple.com/zh-tw/guide/iphone/iphd74cb450f/27/ios/27)、[3](https://support.apple.com/zh-tw/guide/iphone/iphea8b95631/27/ios/27)、[4](https://support.apple.com/zh-tw/guide/iphone/n4pjjxr31uel/27/ios/27)、[5](https://support.apple.com/zh-tw/guide/iphone/iphab4dcff1d/27/ios/27)、[6](https://support.apple.com/zh-tw/guide/iphone/iphc872c0115/27/ios/27)、[7](https://support.apple.com/zh-tw/guide/iphone/iphyrz4rgtgk/27/ios/27)、[8](https://support.apple.com/zh-tw/guide/iphone/ly3pl0v38sek/27/ios/27)
 
+## 5 步驟 iPhone 掃描文件：紙本變 PDF、直接簽名，免印表機、免裝 App
+
+- 掃描：預覽 → 掃描文件 → 整張紙放進畫面，會自動擷取；第二頁接著拍，最後是同一份 PDF
+- 抓不到頁面：切換成手動，自己按快門
+- 修正：點下面的縮圖 → 調整、過濾條件、旋轉、重錄、刪除
+- 漏了一頁：打開 PDF → 按住縮圖 → 掃描頁面
+- 填字：點表單圖示 → 點空格打字；點不到就按 ＋ 加文字表單框
+- 簽名：＋ → 加入簽名檔 → 用手指簽 → 拖到定位，拉藍點調大小
+- 檔案變小：檔名旁的箭頭 → 輸出 → PDF → 打開「最佳化螢幕影像」；「嵌入的文字」打開後可以搜尋內容
+- 改名、上鎖：檔名旁的箭頭 → 重新命名／鎖定（先複製一份沒上鎖的留著，密碼另外告訴對方）
+- 備忘錄也能掃（迴紋針 → 掃描文件），但整則備忘錄輸出成 PDF 時，多頁掃描只留第一頁
+- 步驟照官方手冊整理，完整流程沒有實測；「預覽」要 iOS 26 以上
+
+官方說明：[1](https://support.apple.com/zh-tw/guide/iphone/iphd81075862/27/ios/27)、[2](https://support.apple.com/zh-tw/guide/iphone/iphd7e3c0c74/27/ios/27)、[3](https://support.apple.com/zh-tw/guide/iphone/iph1d3607e5c/27/ios/27)、[4](https://support.apple.com/zh-tw/guide/iphone/iphbf4977cff/27/ios/27)、[5](https://support.apple.com/zh-tw/guide/iphone/iph61c20afe1/27/ios/27)、[6](https://support.apple.com/zh-tw/guide/iphone/iph0bd249ff4/27/ios/27)、[7](https://support.apple.com/zh-tw/guide/iphone/iphe85f2ea31/27/ios/27)、[8](https://support.apple.com/zh-tw/guide/iphone/iph653f28965/27/ios/27)、[9](https://support.apple.com/zh-tw/guide/iphone/iphdf551cfa2/27/ios/27)
+
+## 5 步驟換新 iPhone 資料不漏：舊 iPhone、Android 都能搬，LINE 對話先備份
+
+- 先備份 LINE（舊手機）：主頁 → 設定 → 備份及移動帳號 → 備份聊天記錄 → 馬上進行備份；備份啟用碼記下來
+- LINE 搬得走多少（免費版）：iPhone 換 iPhone，備份過的文字全部；Android 和 iPhone 互換，只有最近 14 天；照片、影片也是最近 14 天
+- 舊手機是 iPhone：兩支放在一起、開 Wi-Fi 和藍牙、接電源，照「快速開始」做
+- iCloud 空間不夠：舊手機 → 設定 → 一般 → 移轉或重置 iPhone → 開始使用，買新 iPhone 可以借用臨時空間，最多 3 週
+- 舊手機是 Android：新 iPhone 第一次設定時選「來自 Android」，Android 裝「移轉到 iOS」；等 iPhone 的進度跑完才算好
+- 移動 LINE：新手機選「使用行動條碼登入」，舊手機 → 備份及移動帳號 → 以行動條碼移動帳號；條碼不要給別人看
+- 舊手機最後清：確認都搬好 → 設定 → 一般 → 移轉或重置 iPhone → 清除所有內容和設定；不要手動刪照片和聯絡人，iCloud 上的也會刪掉
+- 步驟照官方說明整理，沒有實際換機測試
+
+官方說明：[Apple 快速開始](https://support.apple.com/zh-tw/102659)、[從 Android 移轉](https://support.apple.com/zh-tw/118670)、[賣掉或送人之前](https://support.apple.com/zh-tw/109511)、[LINE 移動聊天記錄](https://help.line.me/line/smartphone?lang=zh-Hant&contentId=20020032)、[LINE 行動條碼移動帳號](https://help.line.me/line/smartphone?lang=zh-Hant&contentId=20023519)
+
+## 6 個設定管好小孩的 iPhone：玩多久、買 App、跟誰聊天，爸媽手機上就能改
+
+都從這裡開始：爸媽的手機 → 設定 → 家人共享 → 小孩的名字（小孩要有自己的帳號，全家更新到 iOS 27）
+
+- 全家更新到 iOS 27 之後，先到「設定 → 家庭」點「開始使用」→「立即升級」，才會出現新的分級保護控制
+- 一天玩多久：使用時限
+- 上學、放學、睡覺分開：螢幕使用時間排程 → 加入排程
+- 裝 App 先問爸媽：App 與網站 → 取用限制 → 購買前詢問
+- 哪些網站可以看：App 與網站 → 取用限制 → 過濾
+- 可以跟誰聯絡：允許的聯絡人 → 螢幕使用時間內（只管電話、訊息、FaceTime，不管 LINE 和遊戲聊天）
+- 擋掉不適合的照片：通訊安全
+- 步驟照官方說明整理，沒有用兒童帳號實測
+
+官方說明：[設定分級保護控制](https://support.apple.com/zh-tw/105121)、[用螢幕使用時間管理孩子的 iPhone](https://support.apple.com/zh-tw/108806)
+
 ## 授權
 
 文字整理採 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hant)，請標示 EmilyDuet。iPhone、iOS、iMessage、Apple Wallet 是 Apple Inc. 的商標。
