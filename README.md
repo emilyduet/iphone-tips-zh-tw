@@ -2,9 +2,9 @@
 
 Short iPhone how-to notes in Traditional Chinese, based on Apple's official iPhone User Guide.
 
-每一題只留「點哪裡 → 會看到什麼」，照著做就好。步驟依 Apple 官方《iPhone 使用手冊》iOS 27 版整理，**沒有在自己的 iPhone 上實測**；機型、版本不同，畫面可能不一樣。
+每一題只留「點哪裡 → 會看到什麼」，照著做就好。步驟依 Apple 官方《iPhone 使用手冊》iOS 27 版整理；只有寫「實機確認」的題目，有在 iPhone 上看過；機型、版本不同，畫面可能不一樣。
 
-整理日期：2026-12-26｜EmilyDuet｜本專案與 Apple 無關
+整理日期：2026-12-30｜EmilyDuet｜本專案與 Apple 無關
 
 ## 2 分鐘內能收回！iPhone 傳錯訊息怎麼辦？收回、改字、救回刪掉的簡訊
 
@@ -188,6 +188,171 @@ Short iPhone how-to notes in Traditional Chinese, based on Apple's official iPho
 - 步驟照官方說明整理，沒有用兒童帳號實測
 
 官方說明：[設定分級保護控制](https://support.apple.com/zh-tw/105121)、[用螢幕使用時間管理孩子的 iPhone](https://support.apple.com/zh-tw/108806)
+
+## 5 個設定讓 iPhone 看得更舒服：坐車會暈、動畫太多、畫面太透明
+
+- 坐車會暈：設定 → 輔助使用 → 動態效果 → 車輛動態提示（可能有助於降低動暈症，不是每個人都有效）
+- 常坐車：控制中心 → 加入 → 加入控制項目 → 車輛動態提示
+- 動畫太多：設定 → 輔助使用 → 動態效果 → 減少動態效果
+- 按鈕太透明，iOS 26：設定 → 螢幕顯示與亮度 → Liquid Glass → 不同色調
+- 按鈕太透明，iOS 27：設定 → 外觀 → Liquid Glass → 滑桿往右
+- 背景太花：設定 → 輔助使用 → 顯示與文字大小 → 減少透明度（打開後不能調 Liquid Glass）
+- 字不清楚：同一頁 → 增加對比、粗體文字
+- 設定畫面用 iPhone 11（iOS 26.6.1）實機確認；沒有實際坐車測試效果
+
+官方說明：[自訂螢幕上的動態效果](https://support.apple.com/zh-tw/guide/iphone/iph0b691d3ed/ios)、[調整顯示與文字設定](https://support.apple.com/zh-tw/guide/iphone/iphd6804774e/27/ios/27)
+
+## 6 個 iPhone 相機設定，拍照前先調好：照片不歪、自拍不左右相反、電腦打得開
+
+都在：設定 → 相機
+
+- 照片常常歪：格線、水平儀
+- 自拍左右相反：前置相機鏡像翻轉
+- 電腦打不開照片：格式 → 最相容（檔案會比較大）
+- 影片太佔空間：錄影 → 1080p
+- 不想每次重調：保留設定 → 相機模式、原況照片
+- 設定畫面用 iPhone 11（iOS 26.6.1）實機確認位置；沒有實際拍照比較
+
+Apple 官方說明：[說明 1](https://support.apple.com/zh-tw/guide/iphone/iph3dc593597/ios)、[說明 2](https://support.apple.com/zh-tw/guide/iphone/iph1b88429a6/ios)、[說明 3](https://support.apple.com/zh-tw/guide/iphone/iph62000de98/ios)、[說明 4](https://support.apple.com/zh-tw/guide/iphone/iphc1827d32f/ios)、[照片格式](https://support.apple.com/zh-tw/116944)
+
+## 6 個設定讓 iPhone 打字更順手：地址不用每次重打、單手也按得到、按鍵有震動
+
+- 地址不用重打：設定 → 一般 → 鍵盤 → 替代文字
+- 快速打句號：同一頁 → 句號快速鍵，點兩下空白鍵
+- 單手打字：同一頁 → 單手操作鍵盤
+- 按鍵震動：同一頁 → 觸覺回饋、聲音
+- 螢幕上面按不到：設定 → 輔助使用 → 觸控 → 螢幕上方觸控
+- 一直跳出還原：設定 → 輔助使用 → 觸控 → 晃動來還原（關掉）
+- 設定畫面用 iPhone 11（iOS 26.6.1）實機確認位置；沒有逐項操作測試
+
+Apple 官方說明：[說明 1](https://support.apple.com/zh-tw/guide/iphone/iph3c50f96e/ios)、[說明 2](https://support.apple.com/zh-tw/guide/iphone/iph6d01d862/ios)
+
+## 4 個設定讓 iPhone 唸給你聽：長文章、新聞、訊息，眼睛累了改用聽的
+
+都在：設定 → 輔助使用 → 閱讀與朗讀
+
+- 整頁唸：打開「朗讀螢幕」，兩指從螢幕最上方往下滑
+- 用說的：跟 Siri 說「朗讀螢幕」
+- 只唸一段：打開「朗讀所選範圍」，選文字後點「朗讀」
+- 調快慢：朗讀速度
+- 換聲音：聲音、偵測語言
+- 設定畫面用 iPhone 11（iOS 26.6.1）實機確認位置；沒有逐項操作測試
+
+Apple 官方說明：[說明 1](https://support.apple.com/zh-tw/guide/iphone/iph96b214f0/ios)
+
+## 6 個 iPhone 隱私開關，花 3 分鐘檢查：App 追蹤、廣告、鎖定時的 Siri
+
+- App 追蹤：設定 → 隱私權與安全性 → 追蹤
+- 個人化廣告：設定 → 隱私權與安全性 → Apple 廣告
+- 使用狀況和說話錄音：設定 → 隱私權與安全性 → 分析與改進功能
+- 鎖定時的 Siri：設定 → Siri → 鎖定時允許 Siri
+- 手機靠近、陌生人傳檔案：設定 → 一般 → AirDrop
+- 現在分享給誰：設定 → 隱私權與安全性 → 安全檢查 → 管理分享與取用權限
+- 設定畫面用 iPhone 11（iOS 26.6.1）實機確認位置；沒有逐項操作測試
+
+Apple 官方說明：[說明 1](https://support.apple.com/zh-tw/guide/iphone/iph4f4cbd242/ios)、[說明 2](https://support.apple.com/zh-tw/guide/iphone/iphf60a6a256/ios)、[說明 3](https://support.apple.com/zh-tw/guide/iphone/iph42f0b2d53/ios)
+
+## 4 個 iPhone 睡前設定：內建雨聲、時間到自動停、半夜不被通知吵醒
+
+- 放雨聲：設定 → 輔助使用 → 音訊與視覺 → 背景聲音 → 聲音
+- 時間到自己停：背景聲音 → 使用計時器停止聲音 → 計時器
+- 晚上不跳通知：設定 → 專注模式 → 勿擾模式 → 加入排程
+- 家人還是找得到你：勿擾模式 → 聯絡人
+- 設定好先試一次：請家人打一通電話，也試一次鬧鐘
+- 設定畫面用 iPhone 11（iOS 26.6.1）實機確認位置；沒有逐項操作測試
+
+Apple 官方說明：[說明 1](https://support.apple.com/zh-tw/guide/iphone/iphb2cfa052c/ios)、[說明 2](https://support.apple.com/zh-tw/guide/iphone/iph5c3f5b77b/ios)、[說明 3](https://support.apple.com/zh-tw/guide/iphone/iph21d43af5b/ios)
+
+## 8 句 iPhone Siri 開車照著說：找加油站、唸訊息、回家人、報幾點到
+
+先設好：設定 → Siri → 打開「嘿 Siri」和「鎖定時允許 Siri」；手機放架上，不要拿在手上。
+
+1. 「嘿 Siri，哪裡有加油站？」（電車：「幫我找充電站」）
+2. 「嘿 Siri，導航到離這裡最近的咖啡店」（咖啡店可以換成別的）
+3. 「嘿 Siri，顯示開車回家的路線」（先在聯絡人「我的名片」填住家地址）
+4. 「嘿 Siri，分享我的預計到達時間」（正在導航時說）
+5. 「嘿 Siri，朗讀我的訊息」（內建的「訊息」）
+6. 「嘿 Siri，傳簡訊給媽媽說我會晚點到」
+7. 「嘿 Siri，打給媽媽」／「Siri，掛斷」（掛斷要先打開「通話掛斷」）
+8. 「嘿 Siri，回報事故」（回報給 Apple「地圖」，不是報警）
+
+找車：手機連過車上藍牙或 CarPlay，打開「地圖」→「停車位置」。
+
+句子照 Apple 台灣官方手冊整理，沒有逐句實測。Apple 官方說明：[在車內使用 Siri](https://support.apple.com/zh-tw/guide/iphone/iph0aa8c80e6/27/ios/27)、[用 Siri 完成工作](https://support.apple.com/zh-tw/guide/iphone/ipha48873ed6/27/ios/27)、[分享抵達時間](https://support.apple.com/zh-tw/guide/iphone/iph65c86df8c/27/ios/27)、[停車位置](https://support.apple.com/zh-tw/guide/iphone/ipha13ef1c2e/27/ios/27)
+
+## 7 句 iPhone Siri 幫爸媽設好，照著說就會
+
+先調好（在爸媽的手機上）：
+- 設定 → 輔助使用 → Siri → Siri 暫停時間選「較長」，話沒說完不會被搶話
+- 設定 → Siri → 打開「嘿 Siri」，請爸媽自己錄聲音；「播報來電者」也可以打開
+
+1. 「嘿 Siri，我的女兒是張雅婷」（名字換成你的，要先存在聯絡人）
+2. 「嘿 Siri，跟女兒 FaceTime」
+3. 「嘿 Siri，提醒我每天早上 8 點吃藥」
+4. 「嘿 Siri，朗讀我的訊息」
+5. 「嘿 Siri，打開手電筒」
+6. 「記錄我早上 6 點吃藥」（要新 Siri；先在「健康」→「用藥」加好藥）
+7. 「明天早上 8 點傳訊息給媽媽，祝她生日快樂」（要新 Siri 和 iMessage）
+
+新 Siri：iPhone 15 Pro、15 Pro Max、iPhone 16 以後，iOS 27.3，目前是 Beta 版。
+
+句子照 Apple 台灣官方手冊整理，沒有逐句實測；用藥請照醫師和藥師說的。Apple 官方說明：[Siri 設定](https://support.apple.com/zh-tw/guide/iphone/iphc28624b81abc/27/ios/27)、[Siri 輔助使用設定](https://support.apple.com/zh-tw/guide/iphone/iphaff1d606/27/ios/27)、[新 Siri 在 App 裡能做的事](https://support.apple.com/zh-tw/guide/iphone/g8vk8xe4xtmk/27/ios/27)、[用藥](https://support.apple.com/zh-tw/guide/iphone/iph811670c81/27/ios/27)
+
+## 6 句 iPhone 新 Siri 找東西，照著說就會
+
+第 1～5 句要新 Siri：iPhone 15 Pro、15 Pro Max、iPhone 16 以後，iOS 27.3，目前是 Beta 版。
+
+1. 「幫我找出上週去過的那間咖啡店」（先打開「地圖」→「地點」→「已到訪的地點」）
+2. 「幫我找出有租約 PDF 的那則備忘錄」
+3. 「找出媽媽最近一張微笑的照片」（先在「照片」幫她取好名字）
+4. 「把學校寄來的電子郵件全部加上旗標」
+5. 截圖後點詢問：「這是哪裡？我要怎麼去？」
+6. 「我叔叔什麼時候生日？」（舊 iPhone 也能問，聯絡人要先填好）
+
+不用說話的 2 招：
+- 找車：手機連過車上藍牙或 CarPlay，「地圖」→「停車位置」
+- 找耳機：「尋找」→「裝置」→ 選裝置 →「播放」
+
+句子照 Apple 台灣官方手冊整理，沒有逐句實測。Apple 官方說明：[新 Siri 在 App 裡能做的事](https://support.apple.com/zh-tw/guide/iphone/g8vk8xe4xtmk/27/ios/27)、[詢問螢幕上的內容](https://support.apple.com/zh-tw/guide/iphone/iphmk4p88mkuky/27/ios/27)、[停車位置](https://support.apple.com/zh-tw/guide/iphone/ipha13ef1c2e/27/ios/27)、[尋找裝置](https://support.apple.com/zh-tw/guide/iphone/iph09b087eda/27/ios/27)
+
+## 6 個設定省 iPhone 行動數據：誰在偷吃流量、Wi-Fi 太慢也會用到、出國前先關
+
+- 低數據模式：設定 → 行動服務 → 行動數據選項 → 低數據模式（5G：先點「數據模式」）。iCloud 自動備份會暫停，回家連 Wi-Fi 再備份
+- 看哪個 App 用最多：設定 → 行動服務 → 往下滑到 App 列表；不需要的關掉，以後只用 Wi-Fi
+- 連線輔助：iOS 27 在 設定 → Wi-Fi → 最下面；舊版叫「Wi-Fi 輔助」，在 行動服務 最下面。流量少的人可以關掉
+- 照片：設定 → App → 照片 → 行動數據，關掉後等有 Wi-Fi 才更新
+- App Store：設定 → App → App Store →「行動數據」那一區 → 關掉「自動下載」（不要關到最上面的「行動數據」）
+- Apple Music：設定 → App → 音樂 → 行動網路串流 → 高效率
+- 出國前：行動數據選項 → 關閉「數據漫遊」（有買漫遊方案先問電信公司）；Apple 地圖先用 Wi-Fi 下載離線地圖，有些國家不支援
+- 設定畫面用 iPhone 11（iOS 26.6.1）實機確認位置；沒有實測能省多少流量
+
+Apple 官方說明：[低數據模式](https://support.apple.com/zh-tw/102433)、[行動數據](https://support.apple.com/zh-tw/109323)、[連線輔助](https://support.apple.com/zh-tw/127686)、[App Store 設定](https://support.apple.com/zh-tw/guide/iphone/iph3dfd91de/ios)、[離線地圖](https://support.apple.com/zh-tw/guide/iphone/iphcfb5f5bc6/ios)
+
+## 7 個設定不再漏接 iPhone 電話：鈴聲越按越小聲、忘了關勿擾、響鈴閃燈提醒
+
+- 關勿擾：設定 → 專注模式 → 勿擾模式 → 關閉（最上面時間旁邊有月亮，就是開著）；側面開關露出橘色是靜音，撥回來
+- 鎖住鈴聲音量：設定 → 音效與觸覺回饋 → 先拉大「鈴聲和提示聲」→ 關閉「使用按鈕更改音量」
+- 陌生來電：設定 → App → 電話 → 未知號碼選「永不」（每通都響）、「詢問致電原因」（對方說完才響）或「靜音」（不響）
+- 家人一定會響：聯絡人 → 選家人 → 編輯 → 鈴聲 → 開啟「緊急聯絡人略過設定」
+- 閃燈提醒：設定 → 輔助使用 → 音訊與視覺 → 收到提示時閃爍 → LED 閃光燈、螢幕或兩者
+- 聽到門鈴通知你：設定 → 輔助使用 → 聲音與姓名辨識 → 聲音辨識 → 聲音 → 門鈴（緊急狀況不能只靠它）
+- 自動接聽：設定 → 輔助使用 → 觸控 → 來電語音傳送 → 自動接聽來電，選幾秒後接（誰打來都會接，先跟家人說好）
+- 設定畫面用 iPhone 11（iOS 26.6.1）實機截圖確認；沒有實際打電話測試
+
+Apple 官方說明：[音量](https://support.apple.com/zh-tw/guide/iphone/iphb71f9b54d/ios)、[專注模式](https://support.apple.com/zh-tw/guide/iphone/iph5c3f5b77b/ios)、[緊急聯絡人](https://support.apple.com/zh-tw/guide/iphone/iph21d43af5b/ios)、[篩選來電](https://support.apple.com/zh-tw/guide/iphone/iphe4b3f7823/ios)、[閃爍提醒](https://support.apple.com/zh-tw/guide/iphone/iph79ced06b1/ios)、[聲音辨識](https://support.apple.com/zh-tw/guide/iphone/iphf2dc33312/ios)、[自動接聽](https://support.apple.com/zh-tw/guide/iphone/iph29145acf1/27/ios/27)
+
+## 7 個 iPhone Safari 設定讓上網變清爽：擋彈出視窗、蓋住文章的框框點掉、分頁自動關
+
+- 擋視窗：設定 → App → Safari → 開啟「阻擋彈出式視窗」和「詐騙網站警告」
+- 點掉蓋住文章的框框：網頁上點搜尋欄左邊的按鈕 → 隱藏干擾項目 → 點要隱藏的東西 → 隱藏（會一直換新的廣告可能再出現）
+- 閱讀器：搜尋欄左邊的按鈕 → 顯示閱讀器；要自動：網站設定 → 自動使用閱讀器
+- 自動關分頁：設定 → App → Safari → 關閉標籤頁 → 一個月後；要留的先加書籤
+- 下載位置：設定 → App → Safari → 下載項目 → 我的 iPhone；找檔案：「檔案」App → 瀏覽 → 下載項目
+- 放大網頁的字：搜尋欄左邊的按鈕 → 頁面縮放 → 大的 A
+- 深色網頁（iOS 27.3 以上）：設定 → App → Safari → 適應性深色模式 → 開啟；不是每個網站都有用
+- 設定畫面用 iPhone 11（iOS 26.6.1）實機截圖確認；網頁上的操作依官方說明整理
+
+Apple 官方說明：[彈出式視窗](https://support.apple.com/zh-tw/guide/iphone/ipha49a83ae8/27/ios/27)、[隱藏干擾項目](https://support.apple.com/zh-tw/guide/iphone/iph7778f2888/27/ios/27)、[閱讀器](https://support.apple.com/zh-tw/guide/iphone/iphdc30e3b86/27/ios/27)、[自訂 Safari](https://support.apple.com/zh-tw/guide/iphone/iphb3100d149/27/ios/27)、[找下載的檔案](https://support.apple.com/zh-tw/guide/iphone/iphc9cd7266c/27/ios/27)
 
 ## 授權
 
