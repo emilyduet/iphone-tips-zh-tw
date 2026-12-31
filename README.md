@@ -473,6 +473,27 @@ Siri 寫的是草稿，名字、日期、金額自己看過再送。句子照 Ap
 
 句子照 Apple 台灣官方說明整理，有些是照官方例句換成生活裡的名詞，沒有逐句實測。Apple 官方說明：[開始使用 Siri AI](https://support.apple.com/zh-tw/guide/iphone/iphv6zwrg8jvfgr/27/ios/27)、[Siri 能做的事](https://support.apple.com/zh-tw/guide/iphone/ipha48873ed6/27/ios/27)
 
+## 8 句 iPhone Siri 開學用，照著說就會
+
+給開學要記報告、小考、分組的大學生和高中生。第 1、7 句舊手機也能說；其他要新 Siri：iPhone 15 Pro、15 Pro Max、iPhone 16 以後，iOS 27.3，目前是 Beta 版，每天有使用上限。
+
+1. 「星期二上午 10 點要上統計課」（舊手機也能說。再到「行事曆」→ 點那堂課 →「編輯」→「重複」改成每週，教室寫在「地點」）
+2. 打開老師公布的那一頁：「把這些截止日期，加入行事曆」（加完對一次，重要的用「提示」提早通知）
+3. 先把討論加進行事曆：「幫我在明天的分組討論中，加入 FaceTime 連結」（沒有新 Siri：「編輯」→「視訊通話或會議」）
+4. 「把小安傳來的網站，整理成標籤頁群組，叫期末報告」（小安換成你同學的名字）；常看的那頁：「釘選這個標籤頁」
+5. 打開「備忘錄」那一頁：「幫我解釋一下這段筆記的內容」（只問一塊：截圖 → 框起來 →「詢問」）
+6. 先選取文字：「幫我把這些筆記，濃縮成幾個重點」
+7. 「設定 25 分鐘計時器」（舊手機也能說，休息換成 5 分鐘）
+8. 「幫我做一個適合讀書的播放列表，不要有人聲歌詞」（沒有訂閱 Apple Music 可能做不出來；舊手機說「播放一些輕柔的音樂」）
+
+另外 2 招，舊手機也能用：
+- 記期限：「提醒我星期五晚上 8 點，檢查統計報告」（提早兩天，才有時間改）
+- 分工：「提醒事項」開一個列表 →「共享」→ 用「訊息」或「郵件」傳給組員 → 在那一項打 @ 加組員名字（每個人都要有 Apple 帳號，在 iCloud 打開「提醒事項」）
+
+只教整理和複習，作業和報告要自己寫。Siri 會答錯，日期和重點請自己再對一次。
+
+句子照 Apple 台灣官方手冊整理，沒有逐句實測。Apple 官方說明：[新 Siri 在 App 裡能做的事](https://support.apple.com/zh-tw/guide/iphone/g8vk8xe4xtmk/27/ios/27)、[詢問螢幕上的內容](https://support.apple.com/zh-tw/guide/iphone/iphmk4p88mkuky/27/ios/27)、[使用 Siri 撰寫和摘要](https://support.apple.com/zh-tw/guide/iphone/ipho54eqrx4ms3j/27/ios/27)、[行事曆](https://support.apple.com/zh-tw/guide/iphone/iph3d110f84/27/ios/27)、[共享提醒事項](https://support.apple.com/zh-tw/guide/iphone/iph2a8f9121e/27/ios/27)
+
 ## 8 句 iPhone 新 Siri 上班用，照著說就會
 
 第 3、5、6、7 句要新 Siri：iPhone 15 Pro、15 Pro Max、iPhone 16 以後，iOS 27.3，目前是 Beta 版，每天有使用上限。第 1、2、4、8 句，舊的 iPhone 也能說。
