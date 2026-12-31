@@ -376,6 +376,25 @@ Apple 官方說明：[彈出式視窗](https://support.apple.com/zh-tw/guide/iph
 
 Siri 寫的是草稿，名字、日期、金額自己看過再送。句子照 Apple 台灣官方說明整理，沒有逐句實測。Apple 官方說明：[使用 Siri 撰寫](https://support.apple.com/zh-tw/guide/iphone/ipho54eqrx4ms3j/27/ios/27)、[書寫工具](https://support.apple.com/zh-tw/guide/iphone/iph6f08da1d2/27/ios/27)、[新 Siri 在 App 裡能做的事](https://support.apple.com/zh-tw/guide/iphone/g8vk8xe4xtmk/27/ios/27)、[取消傳送和編輯訊息](https://support.apple.com/zh-tw/guide/iphone/iphe67195653/27/ios/27)、[取消傳送郵件](https://support.apple.com/zh-tw/guide/iphone/iph0e7288015/27/ios/27)
 
+## 5 步驟 iPhone 更新 iOS 27.3.1：看自己哪一版、先備份、空間不夠怎麼辦
+
+1. 看版本：「設定」→「一般」→「關於本機」→ 看「iOS 版本」
+2. 先備份：「設定」→ 你的名字 → iCloud →「iCloud 備份」→「立即備份」（iCloud 空間滿了就不會備份，可以改用電腦備份）
+3. 更新：接上電源、連 Wi-Fi，「設定」→「一般」→「軟體更新」，照畫面上的更新按鈕做；還在 iOS 26 的，往下找「升級到 iOS 27」
+4. 空間不夠：跳出要暫時移除 App 的提示，點「繼續」，更新完會自動裝回來；點「取消」就要自己刪東西
+5. 自動更新：「軟體更新」→「自動更新」→ 打開「自動安裝」，會在晚上充電、連 Wi-Fi 時安裝，裝之前會通知
+
+官方列的版本（2026/12/31 查）：
+
+| 手機 | 版本 | 推出 |
+|---|---|---|
+| iPhone 11 以後 | iOS 27.3.1 | 2026/12/21 |
+| iPhone XS、XS Max、XR | iOS 18.7.13 | 2026/12/21 |
+| iPhone 8、8 Plus、X | iOS 16.7.16 | 2026/5/11 |
+
+更新後資料和設定會留著，但不能退回舊版本。找不到更新，有開 VPN 的先關掉再試，或接電腦更新。
+步驟照 Apple 台灣官方說明整理，沒有逐步實測。Apple 官方說明：[各版本一覽](https://support.apple.com/zh-tw/100100)、[27.3.1 安全性內容](https://support.apple.com/zh-tw/150281)、[更新 iPhone](https://support.apple.com/zh-tw/118575)、[看軟體版本](https://support.apple.com/zh-tw/109065)、[備份 iPhone](https://support.apple.com/zh-tw/guide/iphone/iph3ecf67d29/27/ios/27)
+
 ## 授權
 
 文字整理採 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hant)，請標示 EmilyDuet。iPhone、iOS、iMessage、Apple Wallet 是 Apple Inc. 的商標。
