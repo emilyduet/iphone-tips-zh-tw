@@ -354,6 +354,28 @@ Apple 官方說明：[音量](https://support.apple.com/zh-tw/guide/iphone/iphb7
 
 Apple 官方說明：[彈出式視窗](https://support.apple.com/zh-tw/guide/iphone/ipha49a83ae8/27/ios/27)、[隱藏干擾項目](https://support.apple.com/zh-tw/guide/iphone/iph7778f2888/27/ios/27)、[閱讀器](https://support.apple.com/zh-tw/guide/iphone/iphdc30e3b86/27/ios/27)、[自訂 Safari](https://support.apple.com/zh-tw/guide/iphone/iphb3100d149/27/ios/27)、[找下載的檔案](https://support.apple.com/zh-tw/guide/iphone/iphc9cd7266c/27/ios/27)
 
+## 8 句 iPhone 新 Siri 幫你回訊息，照著說就會
+
+第 1～8 句要新 Siri：iPhone 15 Pro、15 Pro Max、iPhone 16 以後，iOS 27.3，目前是 Beta 版，每天有使用上限。
+先打開要寫的地方，再叫 Siri，說清楚 3 件事：給誰、什麼事、什麼語氣。
+
+1. 「幫我寫請假信給主管，我發燒，今天請一天假，語氣客氣」
+2. 「幫我寫訊息給房東，熱水器壞了，請他來修，客氣但要說清楚」
+3. 「幫我寫訊息婉拒聚餐，謝謝他，這週六沒空，想約下次」
+4. 「幫我校對一下這個」（先選取文字，再點 Siri 的圖示）
+5. 「幫我改寫這段話，語氣正式一點」（先選取文字；改好點「比較」看差別）
+6. 「改短一點，留 3 句就好」（在 Siri 的答案上往下滑，接著說）
+7. 「幫我寫拜年訊息給客戶，謝謝他今年的照顧，要簡短」
+8. 「把我上一則傳給嘉偉的訊息，改成晚上 7 點」（iMessage，傳出 15 分鐘內）
+
+沒打開新 Siri（手機條件一樣）：選取文字 →「書寫工具」→「校對」、「平易近人」、「專業」、「簡潔」，或在「描述你要的更動」打字。
+
+舊手機也能用的 2 招：
+- 訊息傳錯：2 分鐘內，按住訊息 →「取消傳送」（要 iMessage、iOS 16 以後；對話裡會留下紀錄，對方系統太舊可能照樣看得到）
+- 信寄錯：10 秒內，「郵件」收件匣上方 →「取消傳送」；想要久一點：「設定」→ App →「郵件」→「還原傳送延遲」
+
+Siri 寫的是草稿，名字、日期、金額自己看過再送。句子照 Apple 台灣官方說明整理，沒有逐句實測。Apple 官方說明：[使用 Siri 撰寫](https://support.apple.com/zh-tw/guide/iphone/ipho54eqrx4ms3j/27/ios/27)、[書寫工具](https://support.apple.com/zh-tw/guide/iphone/iph6f08da1d2/27/ios/27)、[新 Siri 在 App 裡能做的事](https://support.apple.com/zh-tw/guide/iphone/g8vk8xe4xtmk/27/ios/27)、[取消傳送和編輯訊息](https://support.apple.com/zh-tw/guide/iphone/iphe67195653/27/ios/27)、[取消傳送郵件](https://support.apple.com/zh-tw/guide/iphone/iph0e7288015/27/ios/27)
+
 ## 授權
 
 文字整理採 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hant)，請標示 EmilyDuet。iPhone、iOS、iMessage、Apple Wallet 是 Apple Inc. 的商標。
