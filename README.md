@@ -473,6 +473,32 @@ Siri 寫的是草稿，名字、日期、金額自己看過再送。句子照 Ap
 
 句子照 Apple 台灣官方說明整理，有些是照官方例句換成生活裡的名詞，沒有逐句實測。Apple 官方說明：[開始使用 Siri AI](https://support.apple.com/zh-tw/guide/iphone/iphv6zwrg8jvfgr/27/ios/27)、[Siri 能做的事](https://support.apple.com/zh-tw/guide/iphone/ipha48873ed6/27/ios/27)
 
+## 8 句 iPhone Siri 煮年夜飯，照著說就會
+
+給煮飯時兩手都是油、不能碰手機的人。第 1、2、7 句要新 Siri：iPhone 15 Pro、15 Pro Max、iPhone 16 以後，iOS 27.3，目前是 Beta 版，每天有使用上限。其他 5 句，舊手機也能說。
+
+下廚以前先設好：設定 → Siri → 與 Siri 對話，打開「嘿 Siri」（iOS 27 叫「要求」），「鎖定時允許 Siri」也打開。
+
+1. 「幫我規劃 10 人的年夜飯菜單」（有人吃素也一起講；不滿意接著說「換成比較軟的菜」）
+2. 「幫我找出姑姑寄來的紅燒肉食譜」（會去「郵件」找）→「把這些食材加入我的購物清單」
+3. 「把麻油加入我的購物清單」（一次說一樣）
+4. 「設定 40 分鐘的滷肉計時器」（時間後面加菜名，才知道哪一鍋好了）
+5. 「滷肉計時器還剩多少時間？」「我設定了哪些計時器？」
+6. 「1 磅等於幾公克？」（台斤自己記：1 台斤是 600 公克）
+7. 「有沒有方法讓煎魚不沾鍋？」（聽不懂就接著問「第一步要做什麼？」）
+8. 「播放一些輕柔的音樂」（想自己點歌，要先訂閱 Apple Music）
+
+不用說話的 2 招：
+- 計時器取名字：時鐘 → 計時器 → 在「標籤」打菜名 → 開始，可以同時跑好幾個
+- 清單自動分類：提醒事項 → 加入列表，名字打「購物清單」→ 列表類型改成「採買清單」。中文自動分類要能用新 Siri 的手機
+
+三件事要記得：
+- 有名字的計時器，例句出自 HomePod 使用手冊，用 iPhone 說要先試一次
+- 計時器不會幫你關火，爐子旁邊要有人
+- 食材能放多久，看包裝和官方說明，不要問 Siri
+
+句子照 Apple 台灣官方說明整理，沒有逐句實測。Apple 官方說明：[開始使用 Siri AI](https://support.apple.com/zh-tw/guide/iphone/iphv6zwrg8jvfgr/27/ios/27)、[Siri 能做的事](https://support.apple.com/zh-tw/guide/iphone/ipha48873ed6/27/ios/27)
+
 ## 授權
 
 文字整理採 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hant)，請標示 EmilyDuet。iPhone、iOS、iMessage、Apple Wallet 是 Apple Inc. 的商標。
