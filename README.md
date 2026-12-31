@@ -444,6 +444,35 @@ Siri 寫的是草稿，名字、日期、金額自己看過再送。句子照 Ap
 
 句子照 Apple 台灣官方說明整理，沒有逐句實測。Apple 官方說明：[開始使用 Siri AI](https://support.apple.com/zh-tw/guide/iphone/iphv6zwrg8jvfgr/27/ios/27)、[相機裡的 Siri](https://support.apple.com/zh-tw/guide/iphone/iphu1x9m94ybz8j/27/ios/27)、[Siri 能做的事](https://support.apple.com/zh-tw/guide/iphone/ipha48873ed6/27/ios/27)、[限制小孩裝置上的 Siri](https://support.apple.com/zh-tw/guide/child-safety/block-access-siri-apple-intelligence-features-k4n88xwnliel/web)
 
+## 8 句 iPhone 新 Siri 看螢幕幫你做事，照著說就會
+
+給截圖存了一堆、要用卻找不到的人。除了第 4 句和舊手機 2 招，其他要新 Siri：iPhone 15 Pro、15 Pro Max、iPhone 16 以後，iOS 27.3，目前是 Beta 版，每天有使用上限。
+
+先讓它看到螢幕，兩種方法：
+- 畫面停在那裡，說「嘿 Siri」或按住側邊按鈕，直接問
+- 同時按側邊按鈕和調高音量，馬上放開 → 點最左邊的「詢問」。只問一塊，就拉四個角框起來
+
+1. 「把這場喜宴，連同地點加入行事曆」（加完打開看一眼日期、時間、地點）
+2. 「幫喜宴加上 30 分鐘的交通時間」（要講清楚是哪一個行程）
+3. 「這個包裹，最晚哪一天要領？」（帳單、優惠券也能這樣問哪一天到期）
+4. 「提醒我明天晚上 7 點領包裹」（舊 iPhone 也能說）
+5. 「這份通知，家長要準備什麼？」（先滑到內文；只想看短的，截圖點「生成摘要」）
+6. 「幫我解釋一下這段日文的內容」（只想看翻譯，截圖點「翻譯」）
+7. 「把這份食譜的食材，加入購物清單」（到超市打開「提醒事項」，買一樣勾一樣）
+8. 「哪一份報價比較便宜？」（先存進「檔案」，把兩份一起選起來）
+
+問完點左上角的叉叉，截圖就刪掉；右上角的勾勾才會存起來。
+
+舊手機 2 招：
+- 設定 → 一般 → 語言與地區 → 打開「原況文字」。到「照片」打開截圖，點右下角有線條的方框，字就能拷貝、翻譯
+- 圖裡有地址，一樣點右下角的方框，最下面會出現看路線的按鈕。沒出現就拷貝地址，貼到「地圖」
+
+兩件事要記得：
+- 不認識的人傳的網址不要點。Siri 看得懂，不代表它是真的
+- 日期、金額、要簽名的，回去看一次原文
+
+句子照 Apple 台灣官方說明整理，有些是照官方例句換成生活裡的名詞，沒有逐句實測。Apple 官方說明：[開始使用 Siri AI](https://support.apple.com/zh-tw/guide/iphone/iphv6zwrg8jvfgr/27/ios/27)、[Siri 能做的事](https://support.apple.com/zh-tw/guide/iphone/ipha48873ed6/27/ios/27)
+
 ## 授權
 
 文字整理採 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hant)，請標示 EmilyDuet。iPhone、iOS、iMessage、Apple Wallet 是 Apple Inc. 的商標。
