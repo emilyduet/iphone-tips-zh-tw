@@ -395,6 +395,29 @@ Siri 寫的是草稿，名字、日期、金額自己看過再送。句子照 Ap
 更新後資料和設定會留著，但不能退回舊版本。找不到更新，有開 VPN 的先關掉再試，或接電腦更新。
 步驟照 Apple 台灣官方說明整理，沒有逐步實測。Apple 官方說明：[各版本一覽](https://support.apple.com/zh-tw/100100)、[27.3.1 安全性內容](https://support.apple.com/zh-tw/150281)、[更新 iPhone](https://support.apple.com/zh-tw/118575)、[看軟體版本](https://support.apple.com/zh-tw/109065)、[備份 iPhone](https://support.apple.com/zh-tw/guide/iphone/iph3ecf67d29/27/ios/27)
 
+## 7 個步驟清出 iPhone 空間，照著按就會
+
+從不會刪東西的開始，會刪的放後面。都是 iPhone 內建的，不用新 Siri。
+
+| 步驟 | 會刪東西嗎 | 怎麼按 |
+|---|---|---|
+| 1. 看誰占空間 | 不會 | 「設定」→「一般」→「iPhone 儲存空間」 |
+| 2. 卸載 App | App 先拿掉，資料留下 | 同一頁點 App 的名字 →「卸載 App」（旁邊的「刪除 App」不要按）；自動做：「推薦」裡「卸載未使用的 App」→「啟用」，或「設定」→ App → App Store |
+| 3. 移除下載的影片、音樂、Podcast | 刪下載的檔案 | 影片：到你追劇的 App 裡移除；音樂：「設定」→ App →「音樂」→「已下載的音樂」→「編輯」；Podcast：「資料庫」→「節目」→ 按住節目 →「移除下載項目」 |
+| 4. 下載過的檔案 | 會 | 「檔案」→「瀏覽」→「我的 iPhone」或「iCloud 雲碟」→「下載項目」→ 按住檔案 →「刪除」 |
+| 5. 訊息裡的影片 | 會 | 打開對話 → 點最上面的名字 →「照片」→「編輯」→「選取」→ 挑不要的 → 垃圾桶 |
+| 6. 最近刪除 | 清了救不回來 | 「訊息」→ 過濾的按鈕 →「最近刪除」；「檔案」→「瀏覽」→「最近刪除」；空間夠用就不用清 |
+| 7. 更新時空間不夠 | App 會自動裝回來 | 先備份 →「設定」→「一般」→「軟體更新」；跳出暫時移除 App 的提示，點「繼續」 |
+
+小心這幾個：
+- 「刪除 App」會連資料一起刪，怕刪錯就選「卸載 App」
+- LINE 要在 LINE 裡面自己清，不要刪 App
+- 「保留訊息」選 30 天或一年，舊對話連照片都會自動刪；沒把握就選「永久」
+- 在「iCloud 雲碟」刪的檔案、開了 iCloud 同步的訊息，自己刪掉，其他裝置也會一起不見；「保留訊息」自動刪的，其他裝置會不會跟著刪，官方沒有寫清楚
+- 「系統資料」和暫存檔不用自己清
+
+步驟照 Apple 台灣官方說明（iOS 27）整理，沒有逐步實測，舊版 iOS 的名稱和位置可能不同。Apple 官方說明：[查看儲存空間](https://support.apple.com/zh-tw/108429)、[管理 iPhone 儲存空間](https://support.apple.com/zh-tw/guide/iphone/iph47c931112/27/ios/27)、[移除或刪除 App](https://support.apple.com/zh-tw/guide/iphone/iph248b543ca/27/ios/27)、[刪除訊息和附件](https://support.apple.com/zh-tw/guide/iphone/iph2c9c4bfcb/27/ios/27)、[更新 iPhone](https://support.apple.com/zh-tw/118575)
+
 ## 授權
 
 文字整理採 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hant)，請標示 EmilyDuet。iPhone、iOS、iMessage、Apple Wallet 是 Apple Inc. 的商標。
