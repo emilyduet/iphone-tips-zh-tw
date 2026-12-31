@@ -418,6 +418,32 @@ Siri 寫的是草稿，名字、日期、金額自己看過再送。句子照 Ap
 
 步驟照 Apple 台灣官方說明（iOS 27）整理，沒有逐步實測，舊版 iOS 的名稱和位置可能不同。Apple 官方說明：[查看儲存空間](https://support.apple.com/zh-tw/108429)、[管理 iPhone 儲存空間](https://support.apple.com/zh-tw/guide/iphone/iph47c931112/27/ios/27)、[移除或刪除 App](https://support.apple.com/zh-tw/guide/iphone/iph248b543ca/27/ios/27)、[刪除訊息和附件](https://support.apple.com/zh-tw/guide/iphone/iph2c9c4bfcb/27/ios/27)、[更新 iPhone](https://support.apple.com/zh-tw/118575)
 
+## 8 句 iPhone Siri 寒假顧小孩，照著說就會
+
+給寒假小孩在家的爸媽，用自己的 iPhone 說。第 1、2、3、8 句要新 Siri：iPhone 15 Pro、15 Pro Max、iPhone 16 以後，iOS 27.3，目前是 Beta 版，每天有使用上限。第 4～7 句，舊手機也能說。
+
+1. 「天空為什麼是藍色的？講給 6 歲小孩聽」（前面放小孩的問題，後面說講給幾歲聽）
+2. 接著說：「再講簡單一點，舉一個例子」（答案往下滑，可以看全部、再追問）
+3. 打開「相機」→ 切到 Siri → 對準題目 → 點左邊的詢問按鈕：「這一題要怎麼想？一步一步說明」
+4. 「36 乘以 25 是多少？」「300 的百分之 20 是多少？」「1 公里等於幾公尺？」（小孩先算好，再用來對答案）
+5. 「設定 20 分鐘計時器」（休息的時候，把 20 換成 10）
+6. 「英文的蝴蝶怎麼說？」「butterfly 怎麼拼？」
+7. 「今天天氣如何？」下雨了，有新 Siri 的再問：「有沒有什麼在家玩的遊戲，不用看螢幕？」
+8. 「幫我寫睡前故事，讓怕黑的小熊變勇敢」（先說主角是誰，再說發生什麼事）
+
+舊手機查資料：「在維基百科上尋找彩虹」，看懂再講給小孩聽。
+
+不想讓小孩用 Siri 寫作業：
+- 爸媽的手機：設定 → 家人共享 → 小孩的名字 → 內容與隱私權限制 → 打開「所有取用限制」→ Siri
+- 封鎖「數學輔助」「書寫輔助」，也可以改用經典版，或是不允許 Siri
+
+三件事要記得：
+- Siri 會答錯，大人先看過，再講給小孩聽
+- 小孩的姓名、班級、學校不要說，也不要拍進去
+- 未滿 13 歲：Apple 兒童安全說明寫不能在自己的 iPhone 上用 Siri AI，使用手冊寫只在有限的設定中適用。用爸媽的手機，大人陪著問
+
+句子照 Apple 台灣官方說明整理，沒有逐句實測。Apple 官方說明：[開始使用 Siri AI](https://support.apple.com/zh-tw/guide/iphone/iphv6zwrg8jvfgr/27/ios/27)、[相機裡的 Siri](https://support.apple.com/zh-tw/guide/iphone/iphu1x9m94ybz8j/27/ios/27)、[Siri 能做的事](https://support.apple.com/zh-tw/guide/iphone/ipha48873ed6/27/ios/27)、[限制小孩裝置上的 Siri](https://support.apple.com/zh-tw/guide/child-safety/block-access-siri-apple-intelligence-features-k4n88xwnliel/web)
+
 ## 授權
 
 文字整理採 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hant)，請標示 EmilyDuet。iPhone、iOS、iMessage、Apple Wallet 是 Apple Inc. 的商標。
