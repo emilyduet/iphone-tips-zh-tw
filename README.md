@@ -473,6 +473,28 @@ Siri 寫的是草稿，名字、日期、金額自己看過再送。句子照 Ap
 
 句子照 Apple 台灣官方說明整理，有些是照官方例句換成生活裡的名詞，沒有逐句實測。Apple 官方說明：[開始使用 Siri AI](https://support.apple.com/zh-tw/guide/iphone/iphv6zwrg8jvfgr/27/ios/27)、[Siri 能做的事](https://support.apple.com/zh-tw/guide/iphone/ipha48873ed6/27/ios/27)
 
+## 8 句 iPhone 新 Siri 上班用，照著說就會
+
+第 3、5、6、7 句要新 Siri：iPhone 15 Pro、15 Pro Max、iPhone 16 以後，iOS 27.3，目前是 Beta 版，每天有使用上限。第 1、2、4、8 句，舊的 iPhone 也能說。
+
+1. 「查看今天的行事曆」（今天可以換成明天、下週五；它看的是 iPhone 內建的「行事曆」）
+2. 「提醒我到公司時，記得交報帳單」（保險一點，先在「聯絡人」你的名片填公司地址；「設定」→「隱私權與安全性」→「定位服務」→「提醒事項」選「使用 App 期間」，打開「準確位置」）
+3. 「把我下午 2 點的會議改到 3 點」；要出門再說「幫我的客戶拜訪加上 30 分鐘的交通時間」
+4. 「打開工作專注模式」（先到「設定」→「專注模式」→「工作」，把不能漏接的人加進去）
+5. 「把這個項目符號列表改成檢查表」（先打開那一則備忘錄）
+6. 「幫我找出這份文件裡的營收」（先用「預覽」打開文件）；檔名看不懂就說「把 IMG_1234 重新命名為『會議白板』」
+7. 「把廠商寄來的電子郵件，全部移到『收據』信箱」（信箱先建好）；不想再收就打開那封信說「幫我取消訂閱這份電子報」
+8. 「明天早上 9 點要跟經理開會」；再加一句「設定早上 7 點的鬧鐘」
+
+不用說話的 3 招：
+- 會議改時間：「行事曆」切到「日」或「週」，按住行程，拖到新的時間
+- 會開完自動恢復：「控制中心」→「專注模式」→「勿擾模式」右邊三個點 →「直到下一個行程結束」→ 再點一次三個點
+- 開會錄音轉文字：「備忘錄」→「附件」→「錄音」→「逐字稿」（iPhone 12 以後，支援繁體中文；能用新 Siri 的手機，再點「摘要」）。錄音以前先問大家
+
+改會議、搬信會真的做出去，說完打開看一遍。
+
+句子照 Apple 台灣官方手冊整理，部分名詞換成上班情境，沒有逐句實測。Apple 官方說明：[新 Siri 在 App 裡能做的事](https://support.apple.com/zh-tw/guide/iphone/g8vk8xe4xtmk/27/ios/27)、[Siri 可以完成的工作](https://support.apple.com/zh-tw/guide/iphone/ipha48873ed6/27/ios/27)、[行事曆](https://support.apple.com/zh-tw/guide/iphone/iph3d110f84/27/ios/27)、[提醒事項的時間和地點](https://support.apple.com/zh-tw/guide/iphone/iphec7a1de82/27/ios/27)、[備忘錄錄音](https://support.apple.com/zh-tw/guide/iphone/iphbe11247b5/27/ios/27)、[專注模式](https://support.apple.com/zh-tw/guide/iphone/iph5c3f5b77b/27/ios/27)
+
 ## 10 句 iPhone Siri，舊手機照著說就會
 
 給手上是舊 iPhone、用不了新 Siri 的人。這 10 句不用新 Siri。
