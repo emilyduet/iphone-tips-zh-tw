@@ -473,6 +473,27 @@ Siri 寫的是草稿，名字、日期、金額自己看過再送。句子照 Ap
 
 句子照 Apple 台灣官方說明整理，有些是照官方例句換成生活裡的名詞，沒有逐句實測。Apple 官方說明：[開始使用 Siri AI](https://support.apple.com/zh-tw/guide/iphone/iphv6zwrg8jvfgr/27/ios/27)、[Siri 能做的事](https://support.apple.com/zh-tw/guide/iphone/ipha48873ed6/27/ios/27)
 
+## 10 句 iPhone Siri，舊手機照著說就會
+
+給手上是舊 iPhone、用不了新 Siri 的人。這 10 句不用新 Siri。
+
+先叫出 Siri：按住側邊按鈕（有 Home 鍵的按住 Home 鍵）；或到「設定」→ Siri →「與 Siri 對話」打開「嘿 Siri」。
+
+1. 「提醒我回家的時候，記得收衣服」（先在「聯絡人」自己的名片填住家地址，打開「定位服務」。也能說「提醒我離開公司的時候，記得帶雨傘」）
+2. 「顯示到台北車站的大眾運輸路線」（走路說「步行」；找店說「距離這邊最近的咖啡廳」）
+3. 「我今天走了多遠？」（看手機支不支援；也能問「我昨晚睡了多久？」）
+4. 「300 美金是多少台幣？」★
+5. 「3980 的百分之 85 是多少？」（85 折就說百分之 85；尺寸說「1 公分等於幾寸？」）
+6. 「今天農曆幾號？」★（家人生日：「我叔叔什麼時候生日？」，要先存在「聯絡人」）
+7. 「我的 iPad 在哪裡？」（同一個 Apple 帳號，先打開「尋找」）
+8. 「顯示我的密碼」（以前存過的網站、App 密碼，要先解鎖）
+9. 「Siri，掛斷」（先到「設定」→ Siri →「通話掛斷」打開；對方也聽得到）
+10. 「幫我丟硬幣」★
+
+這 3 件要新 Siri（iPhone 15 Pro、15 Pro Max、iPhone 16 以後）：看著螢幕問它、從信箱裡找一件事、幫你寫好回信。
+
+有 ★ 的 3 句來自[瘋先生的 Siri 教學](https://mrmad.com.tw/siri-daily-usage-tips)（2022 年），官方手冊沒有寫；其他照 Apple 台灣官方 iOS 26 手冊的例句和句型整理。都沒有逐句實測，先試一次。Apple 官方說明：[取得資訊](https://support.apple.com/zh-tw/guide/iphone/iphdd7fb5e11/26/ios/26)、[搭配 App](https://support.apple.com/zh-tw/guide/iphone/iph0193a9d54/26/ios/26)、[控制 iPhone](https://support.apple.com/zh-tw/guide/iphone/iph6d2882a8f/26/ios/26)、[取得路線](https://support.apple.com/zh-tw/guide/iphone/iph639bc4696/26/ios/26)
+
 ## 8 句 iPhone Siri 煮年夜飯，照著說就會
 
 給煮飯時兩手都是油、不能碰手機的人。第 1、2、7 句要新 Siri：iPhone 15 Pro、15 Pro Max、iPhone 16 以後，iOS 27.3，目前是 Beta 版，每天有使用上限。其他 5 句，舊手機也能說。
