@@ -473,6 +473,34 @@ Siri 寫的是草稿，名字、日期、金額自己看過再送。句子照 Ap
 
 句子照 Apple 台灣官方說明整理，有些是照官方例句換成生活裡的名詞，沒有逐句實測。Apple 官方說明：[開始使用 Siri AI](https://support.apple.com/zh-tw/guide/iphone/iphv6zwrg8jvfgr/27/ios/27)、[Siri 能做的事](https://support.apple.com/zh-tw/guide/iphone/ipha48873ed6/27/ios/27)
 
+## 8 句 iPhone Siri 出國照著說就會
+
+第 1、5 句要新 Siri：iPhone 15 Pro、15 Pro Max、iPhone 16 以後，iOS 27.3，目前是 Beta 版，每天有使用上限。其他 6 句，舊 iPhone 原本的 Siri 也能說。都要連上網路。
+
+出發以前：
+1. 「幫我安排三天的東京旅遊行程，每天要去哪裡都列出來」（新 Siri；答案往下滑，可以接著說「第二天不要走太多路」）
+2. 「東京天氣如何？」（新 Siri 還能問：「告訴我東京什麼時候會下雨」）
+3. 「把轉接頭加入我的行李清單」（先在「提醒事項」新增一個清單，叫「行李清單」）
+4. 「設定早上 5 點的鬧鐘」（說完打開「時鐘」看一眼）
+
+機場和當地：
+
+5. 「幫我找出去東京的航班行程」（新 Siri；到了飯店說「幫我找出飯店的訂房確認信」。信要在內建的「郵件」裡）
+6. 「台北現在幾點？」
+7. 「日文的謝謝你怎麼說？」（出發前先在家問一次，看能不能翻）
+8. 「顯示到淺草寺的大眾運輸路線」（走路：「顯示步行到淺草寺的路線」；有的城市可能查不到）
+
+再加 1 招，換匯率：「計算機」→「更改模式」→「轉換」→ 點數字旁邊的單位，選日圓和台幣
+
+出國要注意：
+- 沒有網路，Siri 通常會說連線有問題。上飛機以前先問完、行程先截圖；翻譯：「設定」→「App」→「翻譯」→「語言」先下載
+- 歐盟：Apple 寫 iPhone 上不提供新 Siri
+- 中國大陸：手冊寫不能用；支援頁寫的是 Apple 帳號地區設在中國大陸的人
+- 其他地區：Apple 寫，先打開再出門，到別的地區會繼續運作。台灣人去歐盟、中國大陸玩，算不算在內，官方沒有寫清楚，先假設不能用
+- 時間沒有跟著變：「設定」→「一般」→「日期與時間」→ 打開「自動設定」
+
+句子照 Apple 台灣官方說明整理，沒有逐句實測，影片裡的手機畫面大多是程式畫的示意圖。Apple 官方說明：[開始使用新 Siri](https://support.apple.com/zh-tw/guide/iphone/iphv6zwrg8jvfgr/27/ios/27)、[Siri 能做什麼](https://support.apple.com/zh-tw/guide/iphone/ipha48873ed6/27/ios/27)、[換算貨幣](https://support.apple.com/zh-tw/guide/iphone/iph69d274dde/27/ios/27)、[新 Siri 的地區限制](https://support.apple.com/zh-tw/127893)
+
 ## 8 句 iPhone Siri 開學用，照著說就會
 
 給開學要記報告、小考、分組的大學生和高中生。第 1、7 句舊手機也能說；其他要新 Siri：iPhone 15 Pro、15 Pro Max、iPhone 16 以後，iOS 27.3，目前是 Beta 版，每天有使用上限。
