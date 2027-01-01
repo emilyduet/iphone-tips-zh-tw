@@ -473,6 +473,28 @@ Siri 寫的是草稿，名字、日期、金額自己看過再送。句子照 Ap
 
 句子照 Apple 台灣官方說明整理，有些是照官方例句換成生活裡的名詞，沒有逐句實測。Apple 官方說明：[開始使用 Siri AI](https://support.apple.com/zh-tw/guide/iphone/iphv6zwrg8jvfgr/27/ios/27)、[Siri 能做的事](https://support.apple.com/zh-tw/guide/iphone/ipha48873ed6/27/ios/27)
 
+## 7 個檢查，iPhone 新 Siri 叫不出來照順序看
+
+先看「設定」→ Siri，最上面的圖示：有 BETA，就是新的 Siri。沒有 BETA，從檢查 1 開始；有 BETA 但叫不動，看檢查 5；說今天用完了，看檢查 7。不管哪一種，都要先連上網路。不用把手機清空。
+
+1. 機型和版本：設定 → 一般 → 關於本機。要 iPhone 15 Pro、15 Pro Max 或 iPhone 16 以後，繁體中文要 iOS 27.3
+2. 兩個語言：設定 → 一般 → 語言與地區，第一個是「繁體中文」；設定 → Siri → 語言，選「中文（國語 - 台灣）」，等它下載完
+3. 帳號地區：設定 → 你的名字 → 媒體與購買項目（可能要登入）→ 國家或地區。中國大陸的帳號目前不能用；先看就好，不要急著改
+4. 升級的按鈕：設定 → Siri →「升級至 Siri AI（Beta 版）」，人多時可能要排隊。Siri 本來關著的，先點「開啟 Siri」，再點「試用」。空間最多要 8 GB，較新的機型最多 14 GB。設定裡沒有 Siri，先重新開機，再看 VPN
+5. 「嘿 Siri」：設定 → Siri → 要求，關掉再打開，照畫面唸一次；「按下側邊按鈕來呼叫 Siri」也打開。手機鎖住就叫不動，看「鎖定時允許 Siri」
+6. 麥克風：螢幕朝上（蓋著放通常不會回應）、拿下保護殼、清掉灰塵，用「語音備忘錄」錄一段聽聽看
+7. 今天用完了：每天有使用上限，大約半夜 12 點從頭算起；設計時器、傳訊息這些簡單的照樣可以
+
+另外兩種情況：
+- 話沒說完它就搶答：設定 → 輔助使用 → Siri → Siri 暫停時間 → 較長。不想用說的：設定 → Siri → 要求 → 打開「輸入來與 Siri 對話」，點兩下螢幕最下面就能打字
+- 有反應、沒聲音：設定 → Siri → 回覆 → 偏好語音回應
+
+手機不支援新 Siri，舊的 Siri 也能說：
+- 「嘿 Siri，開啟低耗電模式」
+- 「嘿 Siri，設定 20 分鐘計時器」
+
+步驟照 Apple 官方說明整理，沒有逐項實測，不保證一定會好；影片裡有幾張手機畫面是程式畫的示意圖。Apple 官方說明：[Siri 無法正常運作時](https://support.apple.com/zh-tw/105037)、[Siri AI 需求條件](https://support.apple.com/zh-tw/148218)、[取得 Siri AI](https://support.apple.com/zh-tw/127893)、[使用上限](https://support.apple.com/zh-tw/127901)、[麥克風](https://support.apple.com/zh-tw/101600)、[低耗電模式](https://support.apple.com/zh-tw/101604)、[開啟和啟用 Siri](https://support.apple.com/zh-tw/guide/iphone/iph83aad8922/27/ios/27)
+
 ## 8 句 iPhone Siri 出國照著說就會
 
 第 1、5 句要新 Siri：iPhone 15 Pro、15 Pro Max、iPhone 16 以後，iOS 27.3，目前是 Beta 版，每天有使用上限。其他 6 句，舊 iPhone 原本的 Siri 也能說。都要連上網路。
