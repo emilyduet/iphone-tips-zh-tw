@@ -473,6 +473,29 @@ Siri 寫的是草稿，名字、日期、金額自己看過再送。句子照 Ap
 
 句子照 Apple 台灣官方說明整理，有些是照官方例句換成生活裡的名詞，沒有逐句實測。Apple 官方說明：[開始使用 Siri AI](https://support.apple.com/zh-tw/guide/iphone/iphv6zwrg8jvfgr/27/ios/27)、[Siri 能做的事](https://support.apple.com/zh-tw/guide/iphone/ipha48873ed6/27/ios/27)
 
+## 8 招 iPhone 相機 Siri 模式，對準就問
+
+要新 Siri：iPhone 15 Pro、15 Pro Max、iPhone 16 以後，iOS 27.3，目前是 Beta 版，每天有使用上限。
+
+打開：「相機」→ 點下面的 SIRI → 對準東西。左邊是「詢問」，中間是「這是什麼」，右邊是「搜尋」類似的圖。答案往下滑，可以接著問。
+
+1. 看不懂的按鍵 → 詢問：「我只想脫水，要按哪裡？」
+2. 衣服標籤 → 詢問：「這件可以用洗衣機洗嗎？」
+3. 不認識的盆栽 → 先點中間的按鈕，看這是什麼；再詢問：「葉子變黃，要怎麼照顧？」
+4. 路過的店 → 招牌和菜單一起拍，詢問：「這家店賣什麼？」
+5. 樓下的公告 → 詢問：「幾點到幾點停水？」接著說：「幫我加到行事曆。」
+6. 超市比標示 → 詢問：「這兩罐，哪一罐的糖分比較少？」
+7. 聚餐帳單 → 詢問：「這張帳單 4 個人平分，一個人多少？」
+8. 不認識的線 → 點中間的按鈕，再詢問：「這條線是接什麼用的？」
+
+更快打開：有「相機控制」的手機，按住它，再點 SIRI。
+
+舊手機也能用的一招：備忘錄 → 附件 → 掃描文字 → 對準文字選起來 → 插入
+
+它會看錯：金額、過敏成分、植物能不能吃，自己一定要再確認。證件和信用卡不要拿來問。
+
+步驟照 Apple 台灣官方說明整理，問句大多是換成生活情境，沒有逐句實測。Apple 官方說明：[相機的 Siri 模式](https://support.apple.com/zh-tw/guide/iphone/iphu1x9m94ybz8j/27/ios/27)、[用視覺智慧了解周遭環境](https://support.apple.com/zh-tw/guide/iphone/iph12eb1545e/27/ios/27)、[開始使用 Siri AI](https://support.apple.com/zh-tw/guide/iphone/iphv6zwrg8jvfgr/27/ios/27)、[在備忘錄掃描文字](https://support.apple.com/zh-tw/guide/iphone/iph653f28965/27/ios/27)
+
 ## 7 個檢查，iPhone 新 Siri 叫不出來照順序看
 
 先看「設定」→ Siri，最上面的圖示：有 BETA，就是新的 Siri。沒有 BETA，從檢查 1 開始；有 BETA 但叫不動，看檢查 5；說今天用完了，看檢查 7。不管哪一種，都要先連上網路。不用把手機清空。
